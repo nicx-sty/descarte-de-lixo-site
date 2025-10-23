@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarte Consciente</title> <link rel="stylesheet" href="main.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    
+    </head>
+
+<body>
+    <header>
+            <div class="textos-header">
+                 <h1>🌱 Descarte Consciente</h1>
+                <p>Saiba como cuidar do planeta e descubra pontos de coleta em Venda Nova!</p>
+            </div>
+            
+            </div>
+    </header>
+
+    <main>
+        <section class="texto">
+            <h2>Descarte Adequado do Lixo</h2>
+            <p>
+                O descarte correto do lixo é uma das atitudes mais importantes para preservar o meio ambiente e garantir um futuro sustentável. 
+                Todos os dias, toneladas de resíduos são produzidas e, quando descartados de forma incorreta, podem causar diversos problemas, 
+                como a poluição dos rios, entupimento de bueiros, proliferação de doenças e aumento dos lixões a céu aberto.
+            </p>
+
+            <p>
+                Para evitar esses impactos, é essencial fazer a <strong>coleta seletiva</strong>, ou seja, separar o lixo de acordo com o tipo de material. 
+                Essa separação facilita a reciclagem, reduz o desperdício e ainda ajuda famílias que trabalham com materiais recicláveis. 
+            </p>
+
+            <p>
+                Abaixo, você pode ver o significado de cada cor de lixeira e qual tipo de resíduo deve ser colocado em cada uma:
+            </p>
+
+            <figure style="text-align:center;">
+                <img src="lixeiras-de-coleta-seletiva-larplasticos.webp" 
+                    alt="Cores das lixeiras de coleta seletiva" 
+                    style="max-width:100%; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.2);">
+                <figcaption><em>Tabela de cores das lixeiras e seus respectivos tipos de resíduos.</em></figcaption>
+            </figure>
+
+            <ul>
+                <li><strong>Azul:</strong> papel e papelão.</li>
+                <li><strong>Vermelho:</strong> plástico e isopor.</li>
+                <li><strong>Verde:</strong> vidro.</li>
+                <li><strong>Amarelo:</strong> metal.</li>
+                <li><strong>Preto:</strong> madeira.</li>
+                <li><strong>Laranja:</strong> resíduos perigosos ou contaminados.</li>
+                <li><strong>Branco:</strong> resíduos hospitalares e de serviços de saúde.</li>
+                <li><strong>Roxo:</strong> materiais radioativos.</li>
+                <li><strong>Marrom:</strong> resíduos orgânicos, como restos de alimentos.</li>
+                <li><strong>Cinza:</strong> lixo comum, não reciclável ou misturado.</li>
+            </ul>
+
+            <p>
+                Praticar o descarte correto é um gesto simples, mas com um impacto enorme. 
+                Quando cada pessoa faz a sua parte, contribuímos para uma cidade mais limpa, 
+                reduzimos o uso de recursos naturais e ajudamos na construção de um planeta mais equilibrado e saudável para todos.
+            </p>
+        </section>
+
+        <section class="mapa">
+            <h2>🗺️ Pontos de Coleta em Venda Nova (BH)</h2>
+            <div id="map"></div> <button id="localizarBtn">📍 Mostrar minha localização</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com 💚 para um planeta mais limpo!</p>
+        <a href="interativo.html">
+            <button>Ir para a página interativa</button>
+        </a>
+        
+        </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+body {
+  font-family: "Merriweather", serif;
+  margin: 0;
+  padding: 0;
+  background-color: #faf7f2;
+  background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+  color: #3a372e;
+}
+
+header {
+  background-color: #7fa15f;
+  color: #fffef5;
+  text-align: center;
+  padding: 35px 10px;
+  border-bottom: 4px solid #5d7747;
+}
+
+header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5em;
+  margin: 0;
+}
+
+header p {
+  font-size: 1.1em;
+  color: #f6f3ea;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 15px;
+}
+
+.texto {
+  background-color: #fffef8;
+  border: 1px solid #d9d2c0;
+  border-left: 6px solid #7fa15f;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+  line-height: 1.7;
+}
+
+.texto h2 {
+  color: #5b7741;
+  font-family: "Playfair Display", serif;
+}
+
+.mapa {
+  text-align: center;
+  margin-top: 35px;
+}
+
+#map {
+  height: 420px;
+  width: 100%;
+  border-radius: 10px;
+  border: 3px solid #7fa15f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#localizarBtn {
+  margin-top: 15px;
+  background-color: #7fa15f;
+  color: #fffef8;
+  border: none;
+  padding: 12px 22px;
+  font-size: 1em;
+  font-family: "Poppins", sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#localizarBtn:hover {
+  background-color: #5d7747;
+  transform: scale(1.04);
+}
+
+footer {
+  background-color: #ece8df;
+  color: #3a372e;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  border-top: 2px solid #7fa15f;
+}
+button{
+padding:10px 20px; 
+border:none; 
+border-radius:5px; 
+background-color:#4CAF50; 
+color:white; 
+cursor:pointer;
+}
